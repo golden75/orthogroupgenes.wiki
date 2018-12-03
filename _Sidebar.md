@@ -1,3 +1,2 @@
-Introduction
+[Introduction](https://github.com/golden75/orthogroupgenes/wiki/Introduction)
 
-https://github.com/golden75/orthogroupgenes/wiki/Introduction
